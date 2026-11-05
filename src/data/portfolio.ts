@@ -58,14 +58,14 @@ export const PROJECTS: Project[] = [
     id: 'characterGenerator',
     name: '2d-character-generator',
     access: 'public',
-    demo: 'https://mr-patate.vercel.app',
+    demo: 'https://kayoo.damien-herrero.fr',
     languages: [REACT, TYPESCRIPT],
   },
   {
     id: 'conway',
     name: 'conways-simulation',
     access: 'public',
-    demo: 'https://sym-ca.vercel.app',
+    demo: 'https://automaton.damien-herrero.fr',
     languages: [REACT, TYPESCRIPT],
   },
   {
