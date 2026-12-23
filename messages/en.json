@@ -1,4 +1,7 @@
 {
+  "metadata": {
+    "description": "CV of Damien Herrero, full-stack developer in Lyon, France: projects, experience, skills and education."
+  },
   "header": {
     "language": "Change language",
     "theme": "Toggle theme"
@@ -10,14 +13,14 @@
   },
   "projects": {
     "title": "Featured Projects",
-    "logicGates": {
-      "description": "Interactive simulator to explore and understand how logic gates work through a visual and intuitive interface."
+    "automaton": {
+      "description": "Pixel art game about cellular automata: worlds to explore, from the Game of Life to Lenia, simulated on the GPU."
     },
-    "characterGenerator": {
-      "description": "Create and customize 2D characters from a wide range of visual elements with instant preview."
+    "kayoo": {
+      "description": "Build a character card by card, save your favourite looks, share them by link or export them as images."
     },
-    "conway": {
-      "description": "Visual simulation of Conway’s famous « Game of Life », exploring how dynamic patterns emerge from simple rules."
+    "biclou": {
+      "description": "The nearest Vélo’v bike or free dock at a glance: real-time map of Lyon’s bike-sharing stations, installable and usable offline."
     },
     "lyonHunt": {
       "description": "Geolocated treasure hunt in the city of Lyon, featuring clues to uncover by exploring various locations."
@@ -31,7 +34,7 @@
     "title": "Work Experience",
     "keyAchievements": "Key achievements",
     "koesio": {
-      "period": "May 2022 - Present",
+      "period": "2024 - Present",
       "position": "Full-Stack Developer",
       "description": "Design, development, and continuous improvement of robust business applications and SaaS products, focused on reliability, performance, and user experience.",
       "achievements": [
@@ -43,11 +46,11 @@
       ]
     },
     "ldlc": {
-      "period": "Mar 2020 - Dec 2021",
+      "period": "2022 - 2024",
       "position": "Full-Stack Developer",
       "description": "Maintenance and enhancement of multiple e-commerce sites, with a focus on reducing technical debt. Design and development of new internal management tools.",
       "achievements": [
-        "Maintained and improved 5 e-commerce  including LDLC, Materiel.net and L'armoire de bébé",
+        "Maintained and improved 5 e-commerce sites including LDLC, Materiel.net and L'armoire de bébé",
         "Reduced technical debt through targeted improvements",
         "Designed and built new client management and tracking tools"
       ]
@@ -84,7 +87,7 @@
       ],
       "achievements": [
         "Built web and mobile applications in team projects",
-        "Collaboratif Post-it websocket application, Airbnb website replica",
+        "Collaborative Post-it websocket application, Airbnb website replica",
         "Implemented CI/CD pipelines"
       ]
     },
@@ -104,9 +107,6 @@
         "Tested and debugged embedded electronic systems"
       ]
     }
-  },
-  "footer": {
-    "description": "Powered by Next.js and Tailwind, deployed with Vercel"
   },
   "notFound": {
     "title": "Page not found",

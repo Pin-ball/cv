@@ -1,4 +1,4 @@
-import { PROFILE } from '@src/data/portfolio.ts'
+import { PROFILE } from '@src/data/cv.ts'
 import { Badge } from '@src/ui/Badge.tsx'
 import { Card } from '@src/ui/Card.tsx'
 import { MapPin } from 'lucide-react'
@@ -24,6 +24,12 @@ export function Profile() {
 
         <Badge>{t('experience', { count: years })}</Badge>
       </header>
+
+      <address className="text-muted-foreground hidden gap-4 text-sm not-italic print:flex">
+        {[PROFILE.email, PROFILE.linkedin, PROFILE.github].map((contact) => (
+          <span key={contact}>{contact.replace(/^https:\/\/(www\.)?/, '').replace(/\/$/, '')}</span>
+        ))}
+      </address>
 
       <p className="text-muted-foreground line-clamp-10 text-sm">{t('description')}</p>
     </Card>

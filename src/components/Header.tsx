@@ -2,7 +2,7 @@
 
 import { LanguageMenu } from '@src/components/LanguageMenu.tsx'
 import { ThemeToggle } from '@src/components/ThemeToggle.tsx'
-import { PROFILE } from '@src/data/portfolio.ts'
+import { PROFILE } from '@src/data/cv.ts'
 import clsx from 'clsx'
 import { CodeXml } from 'lucide-react'
 import { useTranslations } from 'next-intl'
@@ -23,7 +23,7 @@ export function Header() {
   }, [])
 
   return (
-    <header className="bg-background sticky top-0 z-50 flex items-center gap-2 border-b px-4 py-2">
+    <header className="bg-background sticky top-0 z-50 flex items-center gap-2 border-b px-4 py-2 print:hidden">
       <CodeXml aria-hidden="true" className="size-4 max-sm:hidden" />
 
       <p

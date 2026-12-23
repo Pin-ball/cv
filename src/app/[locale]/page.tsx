@@ -10,7 +10,7 @@ export default async function Page({ params }: PageProps<'/[locale]'>) {
   await resolveLocale(params)
 
   return (
-    <Shell className="space-y-8">
+    <Shell className="space-y-8 print:space-y-4">
       <Profile />
       <Projects />
       <Experiences />

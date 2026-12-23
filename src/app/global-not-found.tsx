@@ -1,6 +1,6 @@
 import { Document } from '@src/components/Document.tsx'
 import { NotFound } from '@src/components/NotFound.tsx'
-import { PROFILE } from '@src/data/portfolio.ts'
+import { PROFILE } from '@src/data/cv.ts'
 import type { Metadata } from 'next'
 import { getLocale, getTranslations } from 'next-intl/server'
 

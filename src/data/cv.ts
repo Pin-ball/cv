@@ -6,15 +6,15 @@ type Language = {
   color: string
 }
 
-const NEXT: Language = { name: 'Next.js', color: '#64748b' }
 const REACT: Language = { name: 'React.js', color: '#61dafb' }
 const TYPESCRIPT: Language = { name: 'TypeScript', color: '#3178c6' }
+const WEBGL: Language = { name: 'WebGL', color: '#f97316' }
 
 type Project = {
-  id: 'logicGates' | 'characterGenerator' | 'conway' | 'lyonHunt'
+  id: 'automaton' | 'kayoo' | 'biclou' | 'lyonHunt'
   name: string
-  access: 'public' | 'private'
   demo?: string
+  repository?: string
   languages: Language[]
 }
 
@@ -43,35 +43,35 @@ export const PROFILE = {
   name: 'Damien Herrero',
   location: 'Lyon',
   careerStartYear: 2022,
+  github: 'https://github.com/Pin-ball',
   linkedin: 'https://www.linkedin.com/in/damien-herrero-b110111bb/',
   email: 'herrero.damien.1@gmail.com',
 }
 
 export const PROJECTS: Project[] = [
   {
-    id: 'logicGates',
-    name: 'logic-gates-learning',
-    access: 'private',
-    languages: [NEXT, TYPESCRIPT],
+    id: 'automaton',
+    name: 'Automaton',
+    demo: 'https://automaton.damien-herrero.fr',
+    repository: 'https://github.com/Pin-ball/automaton',
+    languages: [REACT, TYPESCRIPT, WEBGL],
   },
   {
-    id: 'characterGenerator',
-    name: '2d-character-generator',
-    access: 'public',
+    id: 'kayoo',
+    name: 'Kayoo',
     demo: 'https://kayoo.damien-herrero.fr',
+    repository: 'https://github.com/Pin-ball/mr-patate',
     languages: [REACT, TYPESCRIPT],
   },
   {
-    id: 'conway',
-    name: 'conways-simulation',
-    access: 'public',
-    demo: 'https://automaton.damien-herrero.fr',
+    id: 'biclou',
+    name: 'Biclou',
+    demo: 'https://biclou.damien-herrero.fr',
     languages: [REACT, TYPESCRIPT],
   },
   {
     id: 'lyonHunt',
-    name: 'lyon-treasure-hunt',
-    access: 'private',
+    name: 'Lyon Treasure Hunt',
     languages: [REACT, TYPESCRIPT],
   },
 ]
@@ -82,7 +82,7 @@ export const EXPERIENCES: Experience[] = [
     company: 'Koesio',
     location: 'Lyon',
     technologies: [
-      'Nest.js',
+      'NestJS',
       'React.js',
       'TypeScript',
       'Docker',
@@ -95,7 +95,7 @@ export const EXPERIENCES: Experience[] = [
     id: 'ldlc',
     company: 'LDLC - LDLC VR Studio',
     location: 'Limonest',
-    technologies: ['Symfony', 'React.js', 'TypeScript', 'Python', 'Docker', 'mySQL', 'Figma'],
+    technologies: ['Symfony', 'React.js', 'TypeScript', 'Python', 'Docker', 'MySQL', 'Figma'],
   },
 ]
 
@@ -108,15 +108,7 @@ export const SKILLS: SkillGroup[] = [
   {
     id: 'backend',
     icon: Database,
-    skills: [
-      'Nest.js',
-      'Express.js',
-      'Symfony',
-      'Python',
-      'PostgreSQL',
-      'Elasticsearch',
-      'MongoDB',
-    ],
+    skills: ['NestJS', 'Express.js', 'Symfony', 'Python', 'PostgreSQL', 'Elasticsearch', 'MongoDB'],
   },
   {
     id: 'cloud',
@@ -126,7 +118,7 @@ export const SKILLS: SkillGroup[] = [
   {
     id: 'tools',
     icon: Wrench,
-    skills: ['Jira', 'Gitlab', 'Figma', 'Postman'],
+    skills: ['Jira', 'GitLab', 'GitHub', 'Figma', 'Postman'],
   },
 ]
 

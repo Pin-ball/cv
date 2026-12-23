@@ -1,23 +1,26 @@
 {
+  "metadata": {
+    "description": "CV de Damien Herrero, développeur full-stack à Lyon : projets, expériences, compétences et formation."
+  },
   "header": {
     "language": "Changer de langue",
     "theme": "Changer de thème"
   },
   "profile": {
     "position": "Développeur Full-Stack",
-    "experience": "Expérience: +{count} ans",
-    "description": "Développeur full-stack passionné, animé par l'exigence de qualité technique et le souci de l'impact produit. Attentif à la fiabilité, à la maintenabilité et à l’expérience utilisateur, j'ai à coeur de concevoir des solutions robustes en gardant une vision long terme."
+    "experience": "Expérience : +{count} ans",
+    "description": "Développeur full-stack passionné, animé par l'exigence de qualité technique et le souci de l'impact produit. Attentif à la fiabilité, à la maintenabilité et à l’expérience utilisateur, j'ai à cœur de concevoir des solutions robustes en gardant une vision long terme."
   },
   "projects": {
     "title": "Projets",
-    "logicGates": {
-      "description": "Simulateur interactif pour explorer et comprendre le fonctionnement des portes logiques de manière visuelle et intuitive."
+    "automaton": {
+      "description": "Jeu en pixel art sur les automates cellulaires : des mondes à explorer, du Jeu de la vie à Lenia, simulés sur le GPU."
     },
-    "characterGenerator": {
-      "description": "Créer et personnaliser des personnages 2D à partir d’un large choix d’éléments visuels, avec aperçu instantané."
+    "kayoo": {
+      "description": "Créer un personnage carte par carte, garder ses looks favoris, les partager par lien ou les exporter en image."
     },
-    "conway": {
-      "description": "Simulation visuelle du célèbre « Jeu de la vie » de Conway, permettant d'explorer l’émergence de motifs dynamiques à partir de règles simples."
+    "biclou": {
+      "description": "Le Vélo’v ou la place libre la plus proche en un coup d’œil : carte en temps réel des stations de Lyon, installable et utilisable hors ligne."
     },
     "lyonHunt": {
       "description": "Chasse au trésor géolocalisée dans la ville de Lyon, comprenant des indices à découvrir en explorant différents lieux."
@@ -31,7 +34,7 @@
     "title": "Expériences professionnelles",
     "keyAchievements": "Réalisations clés ",
     "koesio": {
-      "period": "Mai 2022 - Aujourd’hui",
+      "period": "2024 - Aujourd’hui",
       "position": "Développeur Full-Stack",
       "description": "Conception, développement et amélioration continue d’applications métier et de produits SaaS robustes, orientés vers la fiabilité, la performance et l’expérience utilisateur.",
       "achievements": [
@@ -43,7 +46,7 @@
       ]
     },
     "ldlc": {
-      "period": "Mars 2020 - Décembre 2021",
+      "period": "2022 - 2024",
       "position": "Développeur Full-Stack",
       "description": "Maintenance et évolution de plusieurs sites e-commerce, avec un focus sur la réduction de la dette technique. Conception et développement de nouveaux outils de gestion en interne.",
       "achievements": [
@@ -69,7 +72,7 @@
     }
   },
   "education": {
-    "title": "Etudes",
+    "title": "Études",
     "gpa": "GPA : {gpa}/4.0",
     "keyAchievements": "Réalisations clés ",
     "epitech": {
@@ -84,7 +87,7 @@
       ],
       "achievements": [
         "Développement d’applications web et mobiles en équipe",
-        "Application websocket Post-it collaboratif, réplicat site Airbnb",
+        "Application websocket de Post-it collaboratif, réplique du site Airbnb",
         "Mise en place de pipelines CI/CD et déploiement"
       ]
     },
@@ -104,9 +107,6 @@
         "Tests et mise au point de systèmes électroniques embarqués"
       ]
     }
-  },
-  "footer": {
-    "description": "Propulsé par Next.js et Tailwind, déployé avec Vercel"
   },
   "notFound": {
     "title": "Page introuvable",

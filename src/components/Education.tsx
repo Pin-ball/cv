@@ -1,5 +1,5 @@
 import { CareerCard } from '@src/components/CareerCard.tsx'
-import { EDUCATION } from '@src/data/portfolio.ts'
+import { EDUCATION } from '@src/data/cv.ts'
 import { SectionTitle } from '@src/ui/SectionTitle.tsx'
 import { Tag } from '@src/ui/Tag.tsx'
 import { GraduationCap } from 'lucide-react'

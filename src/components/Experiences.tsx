@@ -1,5 +1,5 @@
 import { CareerCard } from '@src/components/CareerCard.tsx'
-import { EXPERIENCES } from '@src/data/portfolio.ts'
+import { EXPERIENCES } from '@src/data/cv.ts'
 import { SectionTitle } from '@src/ui/SectionTitle.tsx'
 import { Building } from 'lucide-react'
 import { useTranslations } from 'next-intl'

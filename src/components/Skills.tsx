@@ -1,4 +1,4 @@
-import { SKILLS } from '@src/data/portfolio.ts'
+import { SKILLS } from '@src/data/cv.ts'
 import { BulletList } from '@src/ui/BulletList.tsx'
 import { Card } from '@src/ui/Card.tsx'
 import { SectionTitle } from '@src/ui/SectionTitle.tsx'
@@ -12,7 +12,7 @@ export function Skills() {
     <section>
       <SectionTitle icon={Code}>{t('title')}</SectionTitle>
 
-      <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
+      <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4 print:grid-cols-4 print:gap-2">
         {SKILLS.map(({ id, icon: Icon, skills }) => (
           <Card key={id}>
             <h3 className="flex items-center gap-2 font-semibold">
